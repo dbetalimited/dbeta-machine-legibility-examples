@@ -1,0 +1,12 @@
+[
+  {
+    "source": "machine-legibility-aidi-layer",
+    "target": "digital-platform-engineering",
+    "type": "depends_on"
+  },
+  {
+    "source": "ai-search-future",
+    "target": "machine-legibility-aidi-layer",
+    "type": "explains"
+  }
+]

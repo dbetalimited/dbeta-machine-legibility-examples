@@ -1,0 +1,13 @@
+[
+  {
+    "type": "service",
+    "id": "machine-legibility-aidi-layer",
+    "name": "Machine Legibility (AIDI Layer)",
+    "category": "ai-infrastructure",
+    "tags": ["ai", "search", "structured-data"],
+    "dependencies": ["digital-platform-engineering"],
+    "related": ["structural-strategy"],
+    "url": "https://www.dbeta.co.uk/machine-legibility-aidi-layer.html",
+    "lastUpdated": "2026-03-17"
+  }
+]

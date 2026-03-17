@@ -1,0 +1,22 @@
+[
+  {
+    "type": "service",
+    "id": "structural-strategy",
+    "name": "Structural Strategy",
+    "description": "Strategic planning for scalable and governed digital systems.",
+    "category": "digital-architecture",
+    "related": ["digital-platform-engineering", "machine-legibility-aidi-layer"],
+    "url": "https://www.dbeta.co.uk/structural-strategy.html",
+    "lastUpdated": "2026-03-17"
+  },
+  {
+    "type": "service",
+    "id": "digital-platform-engineering",
+    "name": "Digital Platform Engineering",
+    "description": "Development of scalable and maintainable digital platforms.",
+    "category": "digital-architecture",
+    "related": ["structural-strategy"],
+    "url": "https://www.dbeta.co.uk/digital-platform-engineering.html",
+    "lastUpdated": "2026-03-17"
+  }
+]
